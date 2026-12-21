@@ -3,7 +3,7 @@
 
 package:
   name: r-einsum
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5c293b538d11a8a2437c0e2eb8745afcd55438edb146dafdf131a05c1e0ed8ac
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
